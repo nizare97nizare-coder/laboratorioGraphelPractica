@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!-- Le dice al navegador que este archivo es HTML5 -->
+<html lang="es">
+<!-- lang="es": la página está en español -->
+
+<head>
+  <!-- Codificación de caracteres: para que se vean bien tildes y la ñ -->
+  <meta charset="UTF-8">
+  <!-- Hace que la página se adapte al ancho de la pantalla -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Título que aparece en la pestaña del navegador -->
+  <title>Nosotros | Graphel Web</title>
+  <!-- Conecta la hoja de estilos compartida por las 4 páginas -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+  <!-- ENCABEZADO: igual en todas las páginas -->
+  <header class="encabezado">
+    <!-- Contenedor: limita el ancho a 1080px y lo centra -->
+    <div class="contenedor barra">
+
+      <!-- Logotipo: "Web" va en un span para darle otro color con CSS -->
+      <a class="logo" href="index.html">Graphel <span>Web</span></a>
+
+      <!-- Menú de navegación: cada enlace lleva a su página -->
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <!-- La clase "activo" marca la página actual (azul y negrita) -->
+        <a href="nosotros.html" class="activo">Nosotros</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- FRANJA DEL BOLETÍN: igual en todas las páginas -->
+  <section class="boletin">
+    <div class="contenedor barra">
+
+      <!-- Título a la izquierda -->
+      <h2>Suscríbete a nuestro boletín</h2>
+
+      <!-- Formulario a la derecha (solo visual, no envía nada) -->
+      <form action="#">
+        <!-- Campo de correo; placeholder = texto de ejemplo en gris -->
+        <input type="email" placeholder="Ingresa tu correo electrónico">
+        <!-- Botón naranja -->
+        <button type="submit">Suscríbete</button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ZONA PRINCIPAL: el contenido propio de la página Nosotros -->
+  <main class="principal">
+    <!-- Contenedor de dos columnas: contenido a la izquierda, barra lateral a la derecha -->
+    <div class="contenedor interna">
+
+      <!-- COLUMNA IZQUIERDA -->
+      <div class="contenido">
+
+        <!-- Título de la página -->
+        <h1>Nosotros</h1>
+
+        <!-- Párrafo principal -->
+        <p>Graphel Web es un estudio de diseño y desarrollo web ubicado en Armenia, Quindío. Desde nuestros inicios hemos trabajado con comercios, emprendimientos y entidades de la región para construir su presencia en internet. Creemos que un buen sitio web debe ser claro, rápido y fácil de mantener, sin importar el tamaño de la empresa.</p>
+
+        <!-- Panel oscuro destacado (fondo #35424a con CSS) -->
+        <div class="panel destacado">
+          <p>Nuestro equipo está conformado por diseñadores y desarrolladores que combinan creatividad y buenas prácticas técnicas. Antes de escribir una sola línea de código escuchamos a cada cliente, definimos los objetivos del proyecto y proponemos un diseño que se adapte a sus necesidades. Después lo construimos con estándares web actuales y lo acompañamos hasta su publicación.</p>
+        </div>
+
+        <!-- Imagen final. src = ruta del archivo; alt = descripción para accesibilidad -->
+        <!-- Revisa que el nombre coincida con el de tu carpeta imagenes -->
+        <img class="foto" src="imagenes/891.jpg" alt="Manos escribiendo en un portátil junto a una taza de café">
+
+      </div>
+
+      <!-- COLUMNA DERECHA: barra lateral (aside = contenido complementario) -->
+      <aside class="lateral">
+        <!-- Panel oscuro "Qué hacemos" -->
+        <div class="panel que-hacemos">
+          <h2>Qué hacemos</h2>
+          <p>Diseñamos y desarrollamos sitios web a la medida para pequeñas y medianas empresas del Quindío. Acompañamos cada proyecto desde la idea inicial hasta su publicación.</p>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- PIE DE PÁGINA: igual en todas las páginas -->
+  <footer class="pie">
+    <p>Graphel Web © 2026. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
