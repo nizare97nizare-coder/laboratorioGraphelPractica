@@ -1,0 +1,352 @@
+/* =====================================================
+   1. GENERAL (Afecta a las 4 páginas)
+   ===================================================== */
+
+/* Reset básico y tipografía base */
+* { 
+  box-sizing: border-box; 
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #24282b;
+  background: #f4f4f4;
+}
+
+/* Contenedor maestro: centra el contenido y limita el ancho */
+.contenedor {
+  width: 90%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* Utilidad para alinear elementos a los extremos (Flexbox) */
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* --- ENCABEZADO --- */
+.encabezado {
+  height: 105px; /* 100px de alto + 5px del borde inferior */
+  background: #24282b;
+  border-bottom: 5px solid #1293d4;
+}
+
+.encabezado .barra { 
+  height: 100%; 
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+
+.logo span { 
+  color: #1293d4; 
+}
+
+.menu { 
+  display: flex; 
+  gap: 40px; 
+}
+
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.menu a.activo { 
+  color: #1293d4; 
+  font-weight: bold; 
+}
+
+/* --- FRANJA DEL BOLETÍN --- */
+.boletin {
+  background: #24282b;
+  color: #fff;
+  padding: 25px 0;
+}
+
+.boletin h2 { 
+  margin: 0; 
+  font-size: 22px; 
+}
+
+.boletin form { 
+  display: flex; 
+  gap: 6px; 
+}
+
+.boletin input {
+  width: 260px;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.boletin button {
+  height: 38px;
+  padding: 0 20px;
+  border: none;
+  background: #e8491d;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* --- PIE DE PÁGINA --- */
+.pie {
+  background: #1293d4;
+  color: #fff;
+  text-align: center;
+  padding: 32px 0;
+  font-size: 15px;
+}
+
+.pie p { 
+  margin: 0; 
+}
+
+
+/* =====================================================
+   2. PÁGINAS INTERNAS (Nosotros, Servicios, Contacto)
+   ===================================================== */
+
+/* Zona principal (debajo del boletín) */
+.principal { 
+  padding: 20px 0 30px; 
+}
+
+/* Estructura de dos columnas: contenido a la izquierda, barra lateral a la derecha */
+.interna {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start; /* La barra lateral no se estira hacia abajo */
+}
+
+.contenido { 
+  flex: 1; 
+  min-width: 0; 
+}
+
+.lateral { 
+  flex: 0 0 320px; 
+  width: 320px; 
+}
+
+/* Título principal de cada página interna */
+.contenido h1 {
+  margin: 0 0 18px;
+  font-size: 18px;
+}
+
+/* Paneles oscuros (usados en Nosotros y en la barra lateral) */
+.panel { 
+  background: #35424a; 
+  color: #fff; 
+}
+
+.panel p { 
+  margin: 0; 
+}
+
+/* Panel "Qué hacemos" de la barra lateral */
+.que-hacemos { 
+  padding: 30px 15px; 
+}
+
+.que-hacemos h2 { 
+  margin: 0 0 18px; 
+  font-size: 18px; 
+}
+
+
+/* =====================================================
+   3. ESPECÍFICO DE NOSOTROS (nosotros.html)
+   ===================================================== */
+
+/* Separación debajo del primer párrafo */
+.contenido > p { 
+  margin: 0 0 15px; 
+}
+
+/* Panel oscuro destacado con el texto del equipo */
+.destacado { 
+  padding: 15px; 
+}
+
+/* Imagen final: ocupa todo el ancho de la columna */
+.foto {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
+
+
+/* =====================================================
+   4. ESPECÍFICO DE INICIO (index.html)
+   ===================================================== */
+
+/* Portada (Hero) con imagen de fondo y capa oscura */
+.portada {
+  background-image: linear-gradient(rgba(36, 40, 43, 0.45), rgba(36, 40, 43, 0.45)), url('imagenes/cabecera.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  display: flex;
+  align-items: center; 
+  text-align: center;
+  color: #fff;
+}
+
+/* Título de la portada */
+.portada h1 {
+  font-size: 55px;
+  font-weight: bold;
+  margin: 0 0 16px 0; 
+}
+
+/* Texto de la portada */
+.portada p {
+  font-size: 20px;
+  max-width: 760px;
+  margin: 0 auto; 
+}
+
+/* Contenedor de las 3 columnas */
+.columnas-inicio {
+  padding: 30px 0 45px; 
+}
+
+.tres-columnas {
+  display: flex;
+  gap: 40px; 
+  text-align: center;
+}
+
+/* Estilo de cada columna */
+.columna {
+  flex: 1; 
+}
+
+/* Íconos de las columnas */
+.columna img {
+  width: 90px;
+  margin-bottom: 20px;
+}
+
+/* Títulos de las columnas */
+.columna h3 {
+  font-size: 18px;
+  margin: 0 0 18px 0; 
+}
+
+/* Párrafos de las columnas */
+.columna p {
+  font-size: 16px;
+  margin: 0;
+}
+
+
+/* =====================================================
+   5. ESPECÍFICO DE SERVICIOS (servicios.html)
+   ===================================================== */
+
+/* Contenedor de cada tarjeta */
+.tarjeta {
+  background: #e6e6e6;
+  border: 1px solid #cccccc;
+  padding: 30px 20px; 
+  margin-bottom: 6px; 
+}
+
+/* El último elemento no necesita margen inferior */
+.tarjeta:last-child {
+  margin-bottom: 0;
+}
+
+/* Título de la tarjeta */
+.tarjeta h3 {
+  margin: 0 0 14px; 
+  font-size: 18px;
+  color: #24282b;
+}
+
+/* Texto descriptivo de la tarjeta */
+.tarjeta p {
+  margin: 0 0 10px; 
+  font-size: 16px;
+}
+
+/* El precio va en negrita y sin margen inferior */
+.tarjeta .precio {
+  margin: 0;
+  font-weight: bold;
+}
+
+
+/* =====================================================
+   6. ESPECÍFICO DE CONTACTO (contacto.html)
+   ===================================================== */
+
+/* Estilos del formulario */
+.formulario-contacto {
+  margin-top: 10px;
+}
+
+/* Cada campo (etiqueta + input) */
+.campo {
+  margin-bottom: 12px; 
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 4px; 
+}
+
+/* Campos de texto (inputs y textarea) */
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #999999; 
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+.campo input {
+  height: 40px;
+}
+
+.campo textarea {
+  height: 130px;
+  resize: vertical; 
+}
+
+/* Botón Enviar */
+.boton-enviar {
+  width: 100%;
+  height: 40px;
+  border: none;
+  background: #e8491d; 
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Imagen del mapa en la barra lateral */
+.mapa {
+  width: 100%;
+  margin-top: 10px; 
+  display: block;
+}
